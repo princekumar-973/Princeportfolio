@@ -9,7 +9,7 @@ const Education = () => {
             title: "B.Tech in Computer Science",
             institution: "Lovely Professional University, Punjab",
             desc: "Focusing on Full-Stack Engineering, Data Structures, and Cloud Architectures.",
-            result: "CGPA: 7.23",
+            result: "CGPA: 7.51",
             current: true
         },
         {
